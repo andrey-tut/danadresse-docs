@@ -76,8 +76,16 @@ export interface DatavaskInput {
 export interface DatavaskResult {
     kategori: 'A' | 'B' | 'C';
     resultater: Array<{
-        vaskeresultat: { kategori: string; score: number };
         adresse: Record<string, unknown>;
+        aktueladresse: Record<string, unknown> | null;
+        vaskeresultat: {
+            variant: Record<string, string | null>;
+            afstand: number;
+            forskelle: Record<string, number>;
+            parsetadresse: Record<string, string>;
+            ukendtetokens: string[];
+            anvendtstormodtagerpostnummer: { nr: string; navn: string } | null;
+        };
     }>;
 }
 

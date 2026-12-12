@@ -14,7 +14,7 @@ import urllib.parse
 import urllib.request
 
 BASE = "https://api.danadresse.dk"
-API_KEY = os.environ.get("DANADRESSE_API_KEY")  # optional; free tier works without
+API_KEY = os.environ.get("DANADRESSE_API_KEY")  # required — keyless calls get 401
 
 
 def get(path: str, **params) -> object:

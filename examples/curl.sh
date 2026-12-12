@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # Danadresse API — curl examples
 # Drop-in DAWA replacement. Base URL: https://api.danadresse.dk
-# Auth: add  -H "X-Api-Key: dawa_live_..."  (free tier works without a key at a
-# lower per-IP rate limit). Get a key at https://danadresse.dk.
+# Auth: add  -H "X-Api-Key: dawa_live_..."  — required on every call (keyless → 401).
+# Get a free key (2 000 calls/month) at https://danadresse.dk.
 set -euo pipefail
 
 BASE="https://api.danadresse.dk"

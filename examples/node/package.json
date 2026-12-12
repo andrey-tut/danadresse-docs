@@ -1,0 +1,18 @@
+{
+  "name": "danadresse-node-examples",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Example Danadresse API client, CLI demo and webhook receiver for Node 18+",
+  "type": "module",
+  "engines": {
+    "node": ">=18.17"
+  },
+  "scripts": {
+    "demo": "node demo.mjs",
+    "webhook": "node webhook-receiver.mjs",
+    "test": "node --test test-signature.mjs"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

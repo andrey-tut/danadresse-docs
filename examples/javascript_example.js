@@ -6,7 +6,7 @@
  *   DANADRESSE_API_KEY=dawa_live_xxx node javascript_example.js
  */
 const BASE = "https://api.danadresse.dk";
-const API_KEY = process.env.DANADRESSE_API_KEY; // optional; free tier works without
+const API_KEY = process.env.DANADRESSE_API_KEY; // required — keyless calls get 401
 
 async function get(path, params = {}) {
   const url = `${BASE}${path}?${new URLSearchParams(params)}`;

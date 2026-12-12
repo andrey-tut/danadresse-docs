@@ -1,12 +1,12 @@
 # @danadresse/mcp-server
 
-[Model Context Protocol](https://modelcontextprotocol.io) server giving AI agents direct access to **2.4 million Danish addresses** via [Danadresse](https://danadresse.dk) — the drop-in replacement for [DAWA](https://dawa.aws.dk) (which closes 17 August 2026).
+[Model Context Protocol](https://modelcontextprotocol.io) server giving AI agents direct access to **2.4 million Danish addresses** via [Danadresse](https://danadresse.dk) — the drop-in replacement for [DAWA](https://dawa.aws.dk) (which closed on 1 October 2026).
 
 Works with Claude Desktop, Claude Code, Cursor, Continue, Zed and any other MCP-aware client.
 
 ## What it does
 
-The agent gets 7 tools:
+The agent gets 11 tools:
 
 | Tool | Purpose |
 |---|---|
@@ -17,6 +17,10 @@ The agent gets 7 tools:
 | `enrich_with_dagi` | Sogn, politikreds, retskreds, region, opstillingskreds, … |
 | `distance_between` | Haversine km + bearing between two address UUIDs |
 | `address_quality_score` | 0–100 confidence + issue list for partial input |
+| `property_data` | Property record in one call: BFE, valuation, zoning + local plan, terrain, BBR buildings |
+| `list_postnumre` | Postal codes — exact `nr` or search by town name |
+| `list_kommuner` | Municipalities — by `kode` (e.g. 0101) or name |
+| `list_vejnavne` | Street-name search across Denmark |
 
 ## Install
 
@@ -38,7 +42,7 @@ Edit `~/Library/Application Support/Claude/claude_desktop_config.json` (macOS) o
 }
 ```
 
-Restart Claude Desktop. Look for the 🔌 icon in the input box — `danadresse` should appear with 7 tools.
+Restart Claude Desktop. Look for the 🔌 icon in the input box — `danadresse` should appear with 11 tools.
 
 ### Claude Code
 

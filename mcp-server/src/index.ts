@@ -108,7 +108,7 @@ async function main(): Promise<void> {
           content: [
             {
               type: "text",
-              text: `Invalid input for ${name}:\n${err.errors
+              text: `Invalid input for ${name}:\n${err.issues
                 .map((e) => `- ${e.path.join(".") || "(root)"}: ${e.message}`)
                 .join("\n")}`,
             },

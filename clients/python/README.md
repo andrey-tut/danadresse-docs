@@ -2,7 +2,7 @@
 
 **Drop-in DAWA replacement** — Python SDK for Danish address API by LynBro ApS.
 
-[DAWA](https://dawa.aws.dk) closes **17 August 2026**. This SDK is 100% compatible — change one line, add an API key, you're done.
+[DAWA](https://dawa.aws.dk) closed on **1 October 2026** and now answers `410 Gone`. This SDK is 100% compatible — change one line, add an API key, you're done.
 
 ## Install
 

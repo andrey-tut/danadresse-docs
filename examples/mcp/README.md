@@ -4,7 +4,7 @@
 [Model Context Protocol](https://modelcontextprotocol.io) server that gives AI
 agents (Claude Desktop, Claude Code, Cursor, Continue, Zed, …) direct access to
 **2.4M Danish addresses** via the Danadresse API — the drop-in replacement for
-DAWA (which closes 17 August 2026).
+DAWA (which closed on 1 October 2026).
 
 No install needed — `npx` fetches it on first run.
 
@@ -57,7 +57,7 @@ DANADRESSE_API_KEY=dawa_live_… claude mcp add danadresse -- npx -y @danadresse
 ## Cursor / Continue / Zed
 
 Add the same `mcpServers` block to the editor's MCP settings file. The
-`DANADRESSE_API_KEY` is optional — without it you get the free tier at a lower
-rate limit; with it you get your plan's quota.
+`DANADRESSE_API_KEY` is required — keyless calls get `401`. A free key gives 2 000 API
++ 250 MCP calls/month; a paid key gives your plan's quota.
 
 Get a key at <https://danadresse.dk>. Source: [`mcp-server/`](../../mcp-server).

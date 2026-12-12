@@ -196,7 +196,7 @@ export class DanadresseClient {
   autocomplete(opts: {
     q: string;
     fuzzy?: boolean;
-    type?: "vejnavn" | "vejnavn+husnr" | "adgangsadresse" | "adresse";
+    type?: "vejnavn" | "adgangsadresse" | "adresse";   // DAWA's autocomplete tiers
     perSide?: number;
   }): Promise<AutocompleteHit[]> {
     return this.fetchJson<AutocompleteHit[]>("GET", "/autocomplete", {

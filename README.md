@@ -11,10 +11,10 @@
 [![License: MIT](https://img.shields.io/badge/examples-MIT-green)](LICENSE)
 
 **Danadresse** is a drop-in replacement for [DAWA](https://dawa.aws.dk) (Danmarks
-Adressers Web API), which **closes 1 October 2026**. Same endpoints, same query
+Adressers Web API), which **closed on 1 October 2026** (it now answers `410 Gone`). Same endpoints, same query
 parameters, same JSON shapes — migration is a base-URL change plus an
 `X-Api-Key` header. Backed by its own data from Datafordeleren (DAR, BBR,
-Matriklen, DAGI), so it keeps working after DAWA shuts down.
+Matriklen, DAGI), so it is independent of DAWA.
 
 > This is the **public** repo: API reference, client examples and the MCP server.
 > The backend is private. Product site: <https://danadresse.dk>.
@@ -89,7 +89,7 @@ Guide: [danadresse.dk/migration#autocomplete-widget](https://danadresse.dk/en/mi
 | [`examples/`](examples) | curl · Python · JavaScript · PHP · MCP |
 | [`clients/python`](clients/python) | `pip install danadresse` |
 | [`@danadresse/client`](https://www.npmjs.com/package/@danadresse/client) | `npm i @danadresse/client` (JS/TS) |
-| [`clients/wordpress-plugin`](clients/wordpress-plugin) | WordPress / WooCommerce |
+| [Lynbro Danadresse on wordpress.org](https://wordpress.org/plugins/lynbro-danadresse/) | WordPress / WooCommerce (official plugin) |
 | [`clients/migrate-cli`](clients/migrate-cli) | DAWA → Danadresse migration CLI |
 
 ## License

@@ -2,7 +2,7 @@
 
 **Drop-in DAWA replacement** — TypeScript/JavaScript SDK for Danish address API by LynBro ApS.
 
-DAWA (`dawa.aws.dk`) closes **August 17, 2026**. This client is 100% compatible — change one line, add an API key, you're done.
+DAWA (`dawa.aws.dk`) closed on **October 1, 2026** and now answers `410 Gone`. This client is 100% compatible — change one line, add an API key, you're done.
 
 ## Install
 

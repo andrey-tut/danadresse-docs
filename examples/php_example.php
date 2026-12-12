@@ -3,7 +3,7 @@
  * Danadresse API — PHP example (no dependencies).
  *
  * Drop-in DAWA replacement. Base URL: https://api.danadresse.dk
- * Auth: X-Api-Key header (free tier works without a key, lower IP rate limit).
+ * Auth: X-Api-Key header — required on every call (keyless calls get 401).
  *
  *   DANADRESSE_API_KEY=dawa_live_xxx php php_example.php
  */

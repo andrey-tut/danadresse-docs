@@ -36,7 +36,7 @@ const autocompleteZ = z.object({
   query: z.string().min(2).max(200).describe("Partial address text"),
   fuzzy: z.boolean().optional().default(true),
   type: z
-    .enum(["vejnavn", "vejnavn+husnr", "adgangsadresse", "adresse"])
+    .enum(["vejnavn", "adgangsadresse", "adresse"])
     .optional(),
   limit: z.number().int().min(1).max(50).optional().default(10),
 });
@@ -66,9 +66,10 @@ const autocomplete: ToolDef<typeof autocompleteZ> = {
       },
       type: {
         type: "string",
-        enum: ["vejnavn", "vejnavn+husnr", "adgangsadresse", "adresse"],
+        enum: ["vejnavn", "adgangsadresse", "adresse"],
         description:
-          "Restrict result granularity. Default returns the most specific match available.",
+          "DAWA's autocomplete `type`: pins every result to that tier — vejnavn " +
+          "(streets), adgangsadresse (buildings) or adresse (units, default drill).",
       },
       limit: {
         type: "integer",
