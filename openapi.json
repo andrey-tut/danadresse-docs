@@ -4431,7 +4431,7 @@
               ],
               "title": "Regionskode"
             },
-            "description": "Region code, e.g. `1084`."
+            "description": "Region code, e.g. `1083`."
           },
           {
             "name": "side",
@@ -12862,7 +12862,7 @@
                   "type": "null"
                 }
               ],
-              "description": "Flerværdi: 1084|1085",
+              "description": "Flerværdi: 1081|1082",
               "title": "Kode"
             },
             "description": "Code."
@@ -18194,7 +18194,7 @@
               ],
               "title": "Regionskode"
             },
-            "description": "Region code, e.g. `1084`."
+            "description": "Region code, e.g. `1083`."
           },
           {
             "name": "retskredskode",
@@ -19127,6 +19127,17 @@
               "title": "Postnr"
             },
             "description": "Postal code (4 digits). Several: `1550|1551`."
+          },
+          {
+            "name": "srid",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "default": 4326,
+              "title": "Srid"
+            },
+            "description": "Coordinate system: 4326 (WGS84 lon/lat, default) or 25832 (ETRS89 / UTM zone 32N). Any other value is a 400."
           }
         ],
         "responses": {
@@ -19807,10 +19818,10 @@
                   "type": "null"
                 }
               ],
-              "description": "Regionskode, fx 1084. Flerværdi: a|b",
+              "description": "Regionskode, fx 1083. Flerværdi: a|b",
               "title": "Regionskode"
             },
-            "description": "Region code, e.g. `1084`."
+            "description": "Region code, e.g. `1083`."
           },
           {
             "name": "ejerlavkode",
@@ -20677,6 +20688,17 @@
               "title": "Postnr"
             },
             "description": "Postal code (4 digits). Several: `1550|1551`."
+          },
+          {
+            "name": "srid",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "default": 4326,
+              "title": "Srid"
+            },
+            "description": "Coordinate system: 4326 (WGS84 lon/lat, default) or 25832 (ETRS89 / UTM zone 32N). Any other value is a 400."
           }
         ],
         "responses": {
@@ -25591,7 +25613,7 @@
           "enrich"
         ],
         "summary": "Companies at an address",
-        "description": "Points to soge.dk, which holds company (CVR) data per address.",
+        "description": "Points to soge.dk, which holds company (CVR) data per address: `soge.address_search` is the web page, `soge.companies_api` the JSON endpoint (needs a soge.dk key).",
         "operationId": "companies_at_address_api_v1_enrich_adresser__id__virksomheder_get",
         "security": [
           {
@@ -27158,11 +27180,11 @@
             "required": false,
             "schema": {
               "type": "string",
-              "description": "Source adgangsadresse UUID",
+              "description": "Source adgangsadresse or adresse UUID",
               "default": "",
               "title": "From"
             },
-            "description": "Source adgangsadresse UUID"
+            "description": "Source adgangsadresse or adresse UUID"
           },
           {
             "name": "to",
@@ -27170,11 +27192,11 @@
             "required": false,
             "schema": {
               "type": "string",
-              "description": "Destination adgangsadresse UUID",
+              "description": "Destination adgangsadresse or adresse UUID",
               "default": "",
               "title": "To"
             },
-            "description": "Destination adgangsadresse UUID"
+            "description": "Destination adgangsadresse or adresse UUID"
           }
         ],
         "responses": {
@@ -28999,7 +29021,7 @@
             "HTTPBearer": []
           }
         ],
-        "description": "Get a signed POST when watched entities change. `url` must be https; `entities` is a subset of postnummer, kommune, navngivenvej, vejstykke, adgangsadresse, adresse. The response contains the signing `secret` once. Deliveries carry `X-Danadresse-Signature` = hex HMAC-SHA256(secret, raw body). Failed deliveries are not retried; 15 consecutive failures disable the subscription.\n\nGuide: https://danadresse.dk/guides/webhooks-opsaetning"
+        "description": "Get a signed POST when watched entities change. `url` must be https on a public host (400 `url_not_public` otherwise); `entities` is a subset of postnummer, kommune, navngivenvej, vejstykke, adgangsadresse, adresse. The response contains the signing `secret` once. Deliveries carry `X-Danadresse-Signature` = hex HMAC-SHA256(secret, raw body). Failed deliveries are not retried; 15 consecutive failures disable the subscription.\n\nGuide: https://danadresse.dk/guides/webhooks-opsaetning"
       }
     },
     "/api/v1/webhooks/{webhook_id}": {

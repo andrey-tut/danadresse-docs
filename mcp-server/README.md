@@ -116,8 +116,8 @@ Claude:
 ## Build from source
 
 ```bash
-git clone https://github.com/andrey-tut/danadresse-mcp
-cd danadresse-mcp
+git clone https://github.com/andrey-tut/danadresse-docs
+cd danadresse-docs/mcp-server
 npm install
 npm run build
 node dist/index.js

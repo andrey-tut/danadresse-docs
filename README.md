@@ -87,7 +87,7 @@ Guide: [danadresse.dk/migration#autocomplete-widget](https://danadresse.dk/en/mi
 | | |
 |---|---|
 | [`examples/`](examples) | curl · Python · JavaScript · PHP · MCP |
-| [`clients/python`](clients/python) | `pip install danadresse` |
+| [`clients/python`](clients/python) | `pip install "git+https://github.com/andrey-tut/danadresse-python"` |
 | [`@danadresse/client`](https://www.npmjs.com/package/@danadresse/client) | `npm i @danadresse/client` (JS/TS) |
 | [Lynbro Danadresse on wordpress.org](https://wordpress.org/plugins/lynbro-danadresse/) | WordPress / WooCommerce (official plugin) |
 | [`clients/migrate-cli`](clients/migrate-cli) | DAWA → Danadresse migration CLI |

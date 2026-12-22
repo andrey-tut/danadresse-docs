@@ -7,7 +7,7 @@
 ## Install
 
 ```bash
-pip install danadresse
+pip install "git+https://github.com/andrey-tut/danadresse-python"
 ```
 
 ## Quick start
